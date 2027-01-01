@@ -5,12 +5,12 @@ I'm a backend developer in Germany. I build Telegram bots and small web services
 <table>
 <tr>
 <td width="33%"><a href="https://simracing-alliance.online"><img src="img/calendar.jpg" alt="Event calendar with tournaments"></a></td>
-<td width="33%"><img src="img/kurz.jpg" alt="kurz, a link shortener"></td>
+<td width="33%"><a href="https://kurzvlad.duckdns.org"><img src="img/kurz.jpg" alt="kurz, a link shortener"></a></td>
 <td width="33%"><img src="img/monitoring.jpg" alt="Server monitoring panel with demo data"></td>
 </tr>
 <tr>
 <td valign="top"><a href="https://simracing-alliance.online">Event calendar</a> for Simracing Alliance, a client project. Online since August 2026 and still in use.</td>
-<td valign="top">kurz, my link shortener with click stats. GitHub Actions tests and deploys every change.</td>
+<td valign="top"><a href="https://kurzvlad.duckdns.org">kurz</a>, my link shortener with click stats. GitHub Actions tests every change and builds the image.</td>
 <td valign="top">Server monitoring: a Telegram bot with a phone panel. It sends a message when a server has a problem.</td>
 </tr>
 </table>
