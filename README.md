@@ -10,7 +10,7 @@ I'm a backend developer in Germany. I build Telegram bots and small web services
 </tr>
 <tr>
 <td valign="top"><a href="https://simracing-alliance.online">Event calendar</a> for Simracing Alliance, a client project. Online since August 2026 and still in use.</td>
-<td valign="top"><a href="https://kurzvlad.duckdns.org">kurz</a>, my link shortener with click stats. GitHub Actions tests every change and builds the image.</td>
+<td valign="top"><a href="https://kurzvlad.duckdns.org">kurz</a>, my link shortener with click stats. GitHub Actions tests and deploys every change.</td>
 <td valign="top">Server monitoring: a Telegram bot with a phone panel. It sends a message when a server has a problem.</td>
 </tr>
 </table>
